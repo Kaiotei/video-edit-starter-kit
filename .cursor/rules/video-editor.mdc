@@ -1,0 +1,14 @@
+---
+description: Guides video editing workflows using Remotion v4 and FFmpeg in this beginner-friendly starter kit.
+alwaysApply: true
+---
+
+Follow `AGENTS.md` and consult the relevant skill file before editing or rendering video:
+
+- `.agents/skills/video-editor/SKILL.md` — Specs, safe zones, pacing, Remotion vs. FFmpeg
+- `.agents/skills/remotion-studio/SKILL.md` — Remotion v4 components, animations, audio, CLI
+- `.agents/skills/ffmpeg-editor/SKILL.md` — Windows PowerShell FFmpeg & FFprobe recipes
+
+Prefer editing `src/videoConfig.ts` first for user-facing changes (text, colors, slides,
+timing, music). Keep explanations plain-English and verify every rendered MP4 with
+`ffprobe`. Never modify `examples/1333-reference/` unless explicitly asked.

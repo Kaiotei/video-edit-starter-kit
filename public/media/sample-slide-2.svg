@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="orb2" cx="28%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#f9a8d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#g2)"/>
+  <rect width="1280" height="800" fill="url(#orb2)"/>
+  <!-- Three aspect ratio mockups -->
+  <rect x="200" y="180" width="210" height="370" rx="22" fill="#0f172a" fill-opacity="0.68" stroke="#f5d0fe" stroke-width="3"/>
+  <text x="305" y="382" text-anchor="middle" font-family="Consolas, monospace" font-size="34" font-weight="700" fill="#f8fafc">9:16</text>
+  <text x="305" y="425" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#f0abfc">Reels</text>
+
+  <rect x="465" y="210" width="310" height="310" rx="22" fill="#0f172a" fill-opacity="0.68" stroke="#c4b5fd" stroke-width="3"/>
+  <text x="620" y="382" text-anchor="middle" font-family="Consolas, monospace" font-size="36" font-weight="700" fill="#f8fafc">1:1</text>
+  <text x="620" y="425" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ddd6fe">Square</text>
+
+  <rect x="830" y="260" width="290" height="175" rx="20" fill="#0f172a" fill-opacity="0.68" stroke="#7dd3fc" stroke-width="3"/>
+  <text x="975" y="352" text-anchor="middle" font-family="Consolas, monospace" font-size="32" font-weight="700" fill="#f8fafc">16:9</text>
+  <text x="975" y="392" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#bae6fd">YouTube</text>
+
+  <text x="640" y="650" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#f8fafc">SAMPLE SLIDE 02 — THREE FORMATS</text>
+</svg>

@@ -1,0 +1,2 @@
+Finished MP4 videos rendered by 3-RENDER-VIDEO.bat or 4-FFMPEG-QUICK-TOOLS.bat
+will be saved right here in this output/ folder.

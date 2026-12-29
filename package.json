@@ -1,0 +1,24 @@
+{
+  "name": "video-edit-starter-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly Windows Remotion v4 + FFmpeg video editing starter kit",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "render:vertical": "remotion render VerticalReel9x16 output/vertical-reel-9x16.mp4 --codec=h264 --pixel-format=yuv420p --crf=18",
+    "render:square": "remotion render SquarePromo1x1 output/square-promo-1x1.mp4 --codec=h264 --pixel-format=yuv420p --crf=18",
+    "render:landscape": "remotion render LandscapeVideo16x9 output/landscape-video-16x9.mp4 --codec=h264 --pixel-format=yuv420p --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.531",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.531"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.0"
+  }
+}

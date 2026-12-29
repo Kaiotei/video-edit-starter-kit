@@ -1,0 +1,7 @@
+node_modules/
+output/*.mp4
+output/*.png
+output/*.mov
+_temp_subs_*.srt
+.DS_Store
+Thumbs.db
